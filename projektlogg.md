@@ -21,7 +21,24 @@ Slutinlämning: 2027-01-17
 | 2026-12-20 | Anpassade rapportmallen och skrev introduktionskapitlet | |
 | 2026-12-20 | Fastställde projektets avgränsningar och mål | |
 | 2026-12-20 | Fastställde målgrupp, produkturval och sidstruktur | |
+### Grafisk identitet
 
+- Fastställde en färgpalett med sex färger.
+- Kontrollerade kontrastförhållanden för olika kombinationer av text- och bakgrundsfärger enligt WCAG 2.2.
+- Jämförde fyra olika typografiska alternativ och valde en kombination av Cinzel, Cormorant Garamond och Lato.
+- Jämförde två olika placeringar av logotypens symbol och valde den centrerade varianten.
+- Skapade en egen månskära i Figma med två ellipser och boolesk subtraktion.
+- Experimenterade med stjärnornas storlek, antal uddar och placering.
+- Justerade sloganens textstorlek från 28 till 34 px.
+- Justerade stjärnornas placering för att minska associationen till nationsflaggor.
+- Skapade en favicon baserad på logotypens månskära och två stjärnor.
+- Testade faviconens utseende i 64, 32 och 16 px.
+- Exporterade logotypen i SVG-format och faviconen i både SVG- och PNG-format.
+- Skapade en separat mapp för varumärkets grafiska material.
+
+### Användning av AI
+
+ChatGPT användes som stöd vid framtagning av färgpalett, kontrastberäkningar, typografiska kombinationer och jämförande layoutskisser i Figma samt för teknisk vägledning och återkoppling. Den slutliga logotypen och faviconen skapade jag själv i Figma.
 ## Tekniska beslut
 
 - All kod utvecklas från grunden.
