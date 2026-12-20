@@ -18,6 +18,9 @@ Slutinlämning: 2027-01-17
 | 2026-12-18 | Val av företagsnamn, slogan och språk | |
 | 2026-12-18 | Skapade GitHub-repository och branches | |
 | 2026-12-18 | Klonade repository och förberedde utvecklingsmiljön | |
+| 2026-12-20 | Anpassade rapportmallen och skrev introduktionskapitlet | |
+| 2026-12-20 | Fastställde projektets avgränsningar och mål | |
+| 2026-12-20 | Fastställde målgrupp, produkturval och sidstruktur | |
 
 ## Tekniska beslut
 
@@ -29,7 +32,42 @@ Slutinlämning: 2027-01-17
 
 ## Avvikelser från mockups
 
-Dokumenteras under utvecklingen.
+## Fastställda projektbeslut
+
+### Varumärke
+- Företagsnamn: Crimson Moon
+- Slogan: Magic in every stitch
+- Språk: Engelska
+- Stil: Mystisk, exklusiv och mörkt romantisk
+
+### Målgrupp
+- Primär: Kvinnor i åldern 18–65 år som uppskattar handgjorda håraccessoarer, kvalitet och individuella uttryck.
+- Sekundär: Presentköpare och personer som föredrar handgjorda produkter.
+- Geografisk målgrupp: Internationell.
+
+### Produkturval
+- Fluffy Soft Bordeaux
+- Gold Satin
+- Dark Blue Satin
+- Turquoise Satin
+- Metallic XL
+- Velvet Starry Sky
+
+Fluffy Soft Bordeaux används som huvudprodukt vid framtagandet av mockups och för presentation av tillverkningsvideon.
+
+### Sidstruktur
+- Home
+- Shop
+- Sex enskilda produktsidor
+- About Us
+- Shopping Cart (frivilligt)
+
+### Avgränsningar
+- Ingen backend eller databas.
+- Ingen betallösning eller faktisk orderhantering.
+- Sex produkter i grundsortimentet.
+- En produktvideo prioriteras.
+- Obligatoriska kurskrav prioriteras framför extrafunktioner.
 
 ## Problem och lösningar
 
