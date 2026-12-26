@@ -21,7 +21,14 @@ Slutinlämning: 2027-01-17
 | 2026-12-20 | Anpassade rapportmallen och skrev introduktionskapitlet | |
 | 2026-12-20 | Fastställde projektets avgränsningar och mål | |
 | 2026-12-20 | Fastställde målgrupp, produkturval och sidstruktur | |
-### Grafisk identitet
+| 2026-12-26 | Urval av produktbilder till mockups | |
+| 2026-12-26 | Anpassning och redigering i photoshop av hero-bild till liggande format | |
+| 2026-12-26 | Framtagning av två mockups för desktop | |
+| 2026-12-26 | Framtagning av två mockups för mobil | |
+| 2026-12-26 | Export av mockups till projektmappen | |
+
+
+### Visuell design
 
 - Fastställde en färgpalett med sex färger.
 - Kontrollerade kontrastförhållanden för olika kombinationer av text- och bakgrundsfärger enligt WCAG 2.2.
@@ -46,6 +53,14 @@ ChatGPT användes som stöd vid framtagning av färgpalett, kontrastberäkningar
 - Versionshantering sker med Git och GitHub.
 - Utvecklingen sker i dev och färdig kod mergas till main.
 - Befintligt egenproducerat bild- och videomaterial används.
+
+### Mockups
+
+- Tog fram fyra detaljerade mockups i Figma.
+- Anpassade layouten för desktop och mobil.
+- Valde att hoppa över wireframes på grund av tidsbegränsningen.
+- Byggde upp mockupsen i Figma utifrån mina tidigare designval, egna fotografier och egenproducerade logotyp.
+- Exporterade mockupsen i PNG-format.
 
 ## Avvikelser från mockups
 
