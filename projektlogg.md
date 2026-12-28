@@ -26,6 +26,11 @@ Slutinlämning: 2027-01-17
 | 2026-12-26 | Framtagning av två mockups för desktop | |
 | 2026-12-26 | Framtagning av två mockups för mobil | |
 | 2026-12-26 | Export av mockups till projektmappen | |
+| 2026-12-28 | Skapade webbplatsens filstruktur | |
+| 2026-12-28 | Byggde startsidans HTML-struktur | |
+| 2026-12-28 | Utformade startsidan med CSS | |
+| 2026-12-28 | Anpassade layouten för mobil | |
+| 2026-12-28 | Kontrollerade layout och marginaler i webbläsaren | |
 
 
 ### Visuell design
@@ -108,3 +113,13 @@ Dokumenteras löpande.
 ## Kamratgranskning
 
 Dokumenteras efter publicering i kursforumet.
+
+### Implementering av startsidan
+
+- Använde CSS-variabler för färger och typsnitt.
+- Använde Flexbox och CSS Grid för layouten.
+- Valde 768 px som brytpunkt för mobilanpassningen.
+- Använde Google Fonts för webbplatsens typsnitt.
+- Kontrollerade mobilanpassningen vid 390 px.
+- Kontrollerade horisontell överflödning och bildmarginaler med webbläsarens utvecklarverktyg.
+- Förstorade logotypen i desktopversionen eftersom den upplevdes som för liten vid implementeringen.

@@ -1,0 +1,365 @@
+/* Importerar webbplatsens typsnitt */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Lato:wght@400;700&display=swap");
+
+/* =================================
+   Färgpalett och grundinställningar
+   ================================= */
+
+:root {
+  --burgundy: #591b30;
+  --plum: #4d304b;
+  --gold: #c5a572;
+  --champagne: #e8d9c5;
+  --cream: #faf6f0;
+  --soft-black: #242124;
+
+  --font-heading: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Lato", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--soft-black);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--burgundy);
+}
+
+h1 {
+  font-size: clamp(44px, 5vw, 72px);
+}
+
+h2 {
+  font-size: 44px;
+}
+
+h3 {
+  font-size: 30px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Synlig fokusmarkering vid tangentbordsnavigering */
+a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 5px;
+}
+
+/* =================================
+   Sidhuvud och navigation
+   ================================= */
+
+.site-header {
+  background-color: var(--burgundy);
+  color: var(--cream);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 24px 12px;
+}
+
+.logo img {
+  width: 300px;
+  height: auto;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 44px;
+}
+
+nav a {
+  display: inline-block;
+  font-size: 16px;
+  padding: 8px 0;
+}
+
+.site-header nav a:hover,
+.site-header nav a[aria-current="page"] {
+  color: var(--gold);
+}
+
+/* =================================
+   Knappar
+   ================================= */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--burgundy);
+  color: var(--cream);
+  padding: 14px 28px;
+  min-height: 48px;
+  border-radius: 3px;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.button:hover {
+  background-color: var(--plum);
+  text-decoration: none;
+}
+
+/* =================================
+   Hero
+   ================================= */
+
+.hero {
+  position: relative;
+  min-height: 500px;
+  aspect-ratio: 2 / 1;
+  display: flex;
+  align-items: center;
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Fyller hela bildytan */
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  width: 45%;
+  max-width: 650px;
+  padding: 40px 0 40px 7.5%;
+}
+
+.hero-content .eyebrow {
+  color: var(--burgundy);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  margin-bottom: 24px;
+}
+
+.hero-content p {
+  margin-bottom: 20px;
+}
+
+/* =================================
+   Utvalda produkter
+   ================================= */
+
+.featured-products {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 64px 7%;
+  text-align: center;
+}
+
+.featured-products > h2 {
+  margin-bottom: 20px;
+}
+
+.featured-products > p {
+  margin-bottom: 24px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-bottom: 28px;
+}
+
+.product-card {
+  text-align: left;
+}
+
+.product-card img {
+  width: 100%;
+  aspect-ratio: 11 / 12;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.product-card h3 {
+  margin-bottom: 8px;
+}
+
+.product-card .price {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.product-card a {
+  color: var(--burgundy);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* =================================
+   Presentation av företaget
+   ================================= */
+
+.about-preview {
+  background-color: var(--plum);
+  color: var(--cream);
+  padding: 64px 24px;
+  text-align: center;
+}
+
+.about-preview h2 {
+  color: var(--cream);
+  margin-bottom: 16px;
+}
+
+.about-preview p {
+  margin-bottom: 14px;
+}
+
+.about-preview a {
+  color: var(--gold);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* =================================
+   Sidfot
+   ================================= */
+
+.site-footer {
+  background-color: var(--burgundy);
+  color: var(--cream);
+  text-align: center;
+  padding: 28px 24px;
+}
+
+.footer-brand {
+  font-family: var(--font-heading);
+  color: var(--gold);
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.site-footer nav ul {
+  gap: 20px;
+}
+
+.site-footer nav a {
+  font-size: 14px;
+}
+
+.copyright {
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+/* =================================
+   Responsiv layout
+   ================================= */
+
+@media screen and (max-width: 768px) {
+  body {
+    font-size: 17px;
+  }
+
+  h1 {
+    font-size: 44px;
+  }
+
+  h2 {
+    font-size: 36px;
+  }
+
+  h3 {
+    font-size: 29px;
+  }
+
+  .logo img {
+    width: 228px;
+  }
+
+  nav ul {
+    gap: 28px;
+  }
+
+  .hero {
+    display: block;
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+
+  .hero-image {
+    position: static;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: none;
+    background-color: var(--champagne);
+    padding: 28px 24px;
+  }
+
+  .hero-content .eyebrow {
+    font-size: 12px;
+    margin-bottom: 14px;
+  }
+
+  .button {
+    width: 100%;
+  }
+
+  .featured-products {
+    padding: 36px 24px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .product-card img {
+    aspect-ratio: 342 / 310;
+  }
+
+  .about-preview {
+    padding: 36px 24px;
+  }
+
+  .site-footer {
+    padding: 28px 24px;
+  }
+}
