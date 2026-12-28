@@ -42,6 +42,9 @@ Slutinlämning: 2027-01-17
 | 2026-12-28 | Skapade resterande fem produktsidor med PowerShell | |
 | 2026-12-28 | Anpassade produktbeskrivningar och produktegenskaper | |
 | 2026-12-28 | Testade produktsidor och navigation | |
+| 2026-12-28 | Byggde och mobilanpassade About Us | |
+| 2026-12-28 | Anpassade företagets historia utifrån tidigare Etsy-verksamhet | |
+| 2026-12-28 | Kontrollerade webbplatsens navigation | |
 
 
 ### Visuell design
@@ -143,3 +146,10 @@ Dokumenteras efter publicering i kursforumet.
 - Anpassade produktbeskrivningar, produktegenskaper, alt-texter och metadata för respektive produkt.
 - Förberedde ett separat videoavsnitt på produktsidan för Fluffy Soft Bordeaux.
 - Kontrollerade produktsidorna och navigationen i webbläsaren.
+
+### Implementering av About Us
+
+- Återanvände befintlig CSS och kompletterade med en responsiv layout.
+- Beskrev hur projektidén bygger vidare på min Etsy-verksamhet.
+- Presenterade min bakgrund som webbutvecklingsstudent utan att publicera mitt namn.
+- Förtydligade att webbplatsen är ett utbildningsprojekt utan faktisk försäljning.
