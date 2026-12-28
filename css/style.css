@@ -413,3 +413,216 @@ nav a {
     row-gap: 28px;
   }
 }
+
+/* =================================
+   Individuella produktsidor
+   ================================= */
+
+.site-header nav a[aria-current="location"] {
+  color: var(--gold);
+}
+
+.product-page {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 44px 7% 72px;
+}
+
+/* Navigationssökväg */
+
+.breadcrumbs {
+  margin-bottom: 30px;
+  color: var(--burgundy);
+  font-size: 16px;
+}
+
+.breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Lägger till snedstreck mellan länkarna */
+.breadcrumbs li + li::before {
+  content: "/";
+  margin-right: 10px;
+}
+
+.breadcrumbs a {
+  padding: 0;
+}
+
+/* Produktlayout */
+
+.product-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  gap: 72px;
+  align-items: start;
+}
+
+.product-image img {
+  width: 100%;
+  aspect-ratio: 560 / 680;
+  object-fit: cover;
+}
+
+.product-information {
+  padding-top: 24px;
+}
+
+.product-information .eyebrow,
+.video-information .eyebrow {
+  color: var(--burgundy);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.product-information h1 {
+  font-size: clamp(42px, 4vw, 56px);
+  margin-bottom: 20px;
+}
+
+.product-price {
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.product-description {
+  font-size: 21px;
+  margin-bottom: 24px;
+}
+
+/* Produktegenskaper */
+
+.product-details {
+  border-top: 1px solid var(--champagne);
+  padding-top: 24px;
+  margin-bottom: 24px;
+}
+
+.product-details h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.product-details ul {
+  list-style: none;
+  font-size: 19px;
+}
+
+/* =================================
+   Produktvideo
+   ================================= */
+
+.product-video {
+  background-color: var(--champagne);
+  padding: 56px 7%;
+}
+
+.video-layout {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 100px;
+  align-items: center;
+}
+
+.video-information h2 {
+  font-size: 48px;
+  margin-bottom: 18px;
+}
+
+.video-information p {
+  font-size: 21px;
+}
+
+.video-preview {
+  width: 100%;
+  max-width: 280px;
+  margin: 0 auto;
+  background-color: var(--burgundy);
+}
+
+.video-preview img {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+}
+
+/* =================================
+   Mobilanpassning av produktsidor
+   ================================= */
+
+@media screen and (max-width: 768px) {
+  .product-page {
+    padding: 24px;
+  }
+
+  .breadcrumbs {
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+
+  .breadcrumbs a {
+    font-size: 14px;
+  }
+
+  .product-layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .product-image img {
+    aspect-ratio: 342 / 410;
+  }
+
+  .product-information {
+    padding-top: 0;
+  }
+
+  .product-information h1 {
+    font-size: 42px;
+  }
+
+  .product-information .eyebrow,
+  .video-information .eyebrow {
+    font-size: 12px;
+  }
+
+  .product-price {
+    font-size: 23px;
+  }
+
+  .product-description,
+  .product-details ul {
+    font-size: 17px;
+  }
+
+  .product-details h2 {
+    font-size: 30px;
+  }
+
+  .product-video {
+    padding: 36px 24px;
+  }
+
+  .video-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .video-information h2 {
+    font-size: 37px;
+  }
+
+  .video-information p {
+    font-size: 17px;
+  }
+}

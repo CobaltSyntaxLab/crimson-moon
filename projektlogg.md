@@ -35,6 +35,10 @@ Slutinlämning: 2027-01-17
 | 2026-12-28 | Byggde produktkatalogen med sex produkter | |
 | 2026-12-28 | Återanvände och kompletterade befintlig CSS | |
 | 2026-12-28 | Testade produktkatalogens layout och navigation | |
+| 2026-12-28 | Byggde produktsidan för Fluffy Soft Bordeaux | |
+| 2026-12-28 | Utformade responsiv produktlayout med CSS Grid | |
+| 2026-12-28 | Förberedde avsnitt för produktvideo | |
+| 2026-12-28 | Testade produktsidans layout och navigation | |
 
 
 ### Visuell design
