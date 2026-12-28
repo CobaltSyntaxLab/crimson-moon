@@ -31,6 +31,10 @@ Slutinlämning: 2027-01-17
 | 2026-12-28 | Utformade startsidan med CSS | |
 | 2026-12-28 | Anpassade layouten för mobil | |
 | 2026-12-28 | Kontrollerade layout och marginaler i webbläsaren | |
+| 2026-12-28 | Valde ut fotografier till resterande produkter | |
+| 2026-12-28 | Byggde produktkatalogen med sex produkter | |
+| 2026-12-28 | Återanvände och kompletterade befintlig CSS | |
+| 2026-12-28 | Testade produktkatalogens layout och navigation | |
 
 
 ### Visuell design
@@ -97,7 +101,7 @@ Fluffy Soft Bordeaux används som huvudprodukt vid framtagandet av mockups och f
 - Shop
 - Sex enskilda produktsidor
 - About Us
-- Shopping Cart (frivilligt)
+
 
 ### Avgränsningar
 - Ingen backend eller databas.
@@ -105,6 +109,7 @@ Fluffy Soft Bordeaux används som huvudprodukt vid framtagandet av mockups och f
 - Sex produkter i grundsortimentet.
 - En produktvideo prioriteras.
 - Obligatoriska kurskrav prioriteras framför extrafunktioner.
+- Valde bort varukorg, sökfunktion och produktfiltrering för att prioritera de obligatoriska kurskraven.
 
 ## Problem och lösningar
 

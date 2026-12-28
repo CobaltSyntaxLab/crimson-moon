@@ -363,3 +363,53 @@ nav a {
     padding: 28px 24px;
   }
 }
+
+/* =================================
+   Produktkatalog - Shop
+   ================================= */
+
+.shop-intro {
+  background-color: var(--champagne);
+  text-align: center;
+  padding: 64px 24px;
+}
+
+.shop-intro h1 {
+  margin-bottom: 20px;
+}
+
+.shop-intro p {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.shop-products {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 64px 7%;
+}
+
+.shop-products h2 {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.shop-products .product-grid {
+  row-gap: 48px; /* Avstånd mellan produktraderna */
+}
+
+/* Mobilanpassning av produktkatalogen */
+
+@media screen and (max-width: 768px) {
+  .shop-intro {
+    padding: 36px 24px;
+  }
+
+  .shop-products {
+    padding: 36px 24px;
+  }
+
+  .shop-products .product-grid {
+    row-gap: 28px;
+  }
+}
