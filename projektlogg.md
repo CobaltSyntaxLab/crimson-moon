@@ -39,6 +39,9 @@ Slutinlämning: 2027-01-17
 | 2026-12-28 | Utformade responsiv produktlayout med CSS Grid | |
 | 2026-12-28 | Förberedde avsnitt för produktvideo | |
 | 2026-12-28 | Testade produktsidans layout och navigation | |
+| 2026-12-28 | Skapade resterande fem produktsidor med PowerShell | |
+| 2026-12-28 | Anpassade produktbeskrivningar och produktegenskaper | |
+| 2026-12-28 | Testade produktsidor och navigation | |
 
 
 ### Visuell design
@@ -132,3 +135,11 @@ Dokumenteras efter publicering i kursforumet.
 - Kontrollerade mobilanpassningen vid 390 px.
 - Kontrollerade horisontell överflödning och bildmarginaler med webbläsarens utvecklarverktyg.
 - Förstorade logotypen i desktopversionen eftersom den upplevdes som för liten vid implementeringen.
+
+### Implementering av produktsidor
+
+- Använde produktsidan för Fluffy Soft Bordeaux som mall för övriga produktsidor.
+- Återanvände befintlig CSS för att få en enhetlig och responsiv layout.
+- Anpassade produktbeskrivningar, produktegenskaper, alt-texter och metadata för respektive produkt.
+- Förberedde ett separat videoavsnitt på produktsidan för Fluffy Soft Bordeaux.
+- Kontrollerade produktsidorna och navigationen i webbläsaren.
